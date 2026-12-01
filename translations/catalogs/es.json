@@ -5,7 +5,7 @@
   "reviewer": "unassigned",
   "review_date": "",
   "translation_date": "2026-11-17",
-  "source_digest": "94ff0be0b69a28bae2ec220c633034844720427666cbb7dc4f0328dd97e09d65",
+  "source_digest": "1da01dcd9769bec6e3a87778f9fe8e0246d7f80128b839ba177f9001934c4383",
   "messages": {
     "(10.1007/3-540-34596-5_15). Publication type: book-chapter.": "(10.1007/3-540-34596-5_15). Tipo de publicación: libro-capítulo.",
     "(2013 publisher issue).": "(Edición del editor de 2013).",
@@ -11203,8 +11203,20 @@
     "· checked 2026-11-30": "· comprobado el 2026-11-30",
     "Help verify Pennsylvania project payments ↗": "Ayuda a verificar los pagos de proyectos de Pensilvania ↗",
     "November 30 research checkpoint ↗": "Estado de la investigación al 30 de noviembre ↗",
-    "Pennsylvania protocol v0.5 ↗": "Protocolo v0.5 de Pensilvania ↗"
+    "Pennsylvania protocol v0.5 ↗": "Protocolo v0.5 de Pensilvania ↗",
+    ". It lists 34 starting points for literature discovery, existing-data research, analysis, simulation, research communication, and research practice. It supports the six": ". Ofrece 34 puntos de partida para buscar bibliografía, investigar con datos existentes, analizar, simular, comunicar resultados y mejorar la práctica investigadora. Sirve a las seis",
+    "263 results · all content": "263 resultados · todo el contenido",
+    "AGPL-3.0-only for project code. The separate proof archive and third-party materials have their own terms.": "El código del proyecto usa AGPL-3.0-only. El archivo separado de demostraciones y los materiales de terceros tienen sus propias condiciones.",
+    "Develop candidate proofs and check them independently with Lean 4": "Elaborar demostraciones candidatas y verificarlas de forma independiente con Lean 4",
+    "Lean source;JSON": "Código fuente de Lean;JSON",
+    "No account or model key for the local starter replay. Live model runs require configured credentials.": "La reproducción inicial en local no requiere cuenta ni clave del modelo. Para ejecutar un modelo se necesitan credenciales configuradas.",
+    "RES-034 · Informatics": "RES-034 · Informática",
+    "Replay a check of a candidate proof in Lean": "Reproducir la verificación de una demostración candidata en Lean",
+    "Research resource starter catalog: Browse the resource catalog or download the comma-separated values (CSV) table . It lists 34 starting points for literature discovery, existing-data research, analysis, simulation, rese": "Catálogo inicial de recursos de investigación. Consulte el catálogo o descargue la tabla CSV. Reúne 34 recursos para bibliografía, datos existentes, análisis, simulación y práctica investigadora.",
+    "The starter replay uses scripted candidates and runs the Lean checks locally. Record the source commit and Lean version. This example shows the verification steps.": "La reproducción inicial usa demostraciones candidatas preparadas de antemano y ejecuta Lean en local. Registre el commit y la versión de Lean. El ejemplo muestra las etapas de la verificación.",
+    "RES-034 TheoremOS Informatics scientific_software Develop candidate proofs and check them independently with Lean 4 https://github.com/HuggingMath/theorem-os https://github.com/HuggingMath/theorem-os/blob/80ef5c6bc50e564c7f8fe1ffae67c2d256dd6ed1/README_EN.md#quick-start open_source_software No account or model key for the local starter replay. Live model runs require configured credentials. AGPL-3.0-only for project code. The separate proof archive and third-party materials have their own terms. https://github.com/HuggingMath/theorem-os/blob/80ef5c6bc50e564c7f8fe1ffae67c2d256dd6ed1/LICENSE Lean source;JSON 2026-12-01 docs_reviewed The starter replay uses scripted candidates and runs the Lean checks locally. Record the source commit and Lean version. This example shows the verification steps.": "RES-034 · Informática TheoremOS Elaborar demostraciones candidatas y verificarlas de forma independiente con Lean 4 https://github.com/HuggingMath/theorem-os La reproducción inicial en local no requiere cuenta ni clave del modelo. Para ejecutar un modelo se necesitan credenciales configuradas. El código del proyecto usa AGPL-3.0-only. El archivo separado de demostraciones y los materiales de terceros tienen sus propias condiciones. Código fuente de Lean;JSON 2026-12-01 La reproducción inicial usa demostraciones candidatas preparadas de antemano y ejecuta Lean en local. Registre el commit y la versión de Lean. El ejemplo muestra las etapas de la verificación.",
+    "RES-034 TheoremOS Informatics scientific_software Develop candidate proofs and check them independently with Lean 4 https://github.com/HuggingMath/theorem-os https://github.com/HuggingMath/theorem-os/…": "RES-034 · Informática TheoremOS Elaborar demostraciones candidatas y verificarlas de forma independiente con Lean 4 https://github.com/HuggingMath/theorem-os…"
   },
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
-  "source_commit": "b1fe9f837eee5b9e56e54330d139dd5c09824a39"
+  "source_commit": "7750455c38080328df54eddc9460ddf9d75919b1"
 }

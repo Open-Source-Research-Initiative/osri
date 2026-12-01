@@ -11201,10 +11201,22 @@
     "· checked 2026-11-30": "· فُحص في 2026-11-30",
     "Help verify Pennsylvania project payments ↗": "ساعد في التحقق من مدفوعات المشاريع في بنسلفانيا ↗",
     "November 30 research checkpoint ↗": "مستجدات البحث حتى 30 نوفمبر ↗",
-    "Pennsylvania protocol v0.5 ↗": "بروتوكول بنسلفانيا، الإصدار 0.5 ↗"
+    "Pennsylvania protocol v0.5 ↗": "بروتوكول بنسلفانيا، الإصدار 0.5 ↗",
+    ". It lists 34 starting points for literature discovery, existing-data research, analysis, simulation, research communication, and research practice. It supports the six": ". يضم 34 نقطة بداية لاكتشاف المراجع والبحث بالبيانات المتاحة والتحليل والمحاكاة والتواصل والممارسة البحثية. ويدعم المجالات الستة",
+    "263 results · all content": "263 نتيجة · كل المحتوى",
+    "AGPL-3.0-only for project code. The separate proof archive and third-party materials have their own terms.": "يخضع كود المشروع لترخيص AGPL-3.0-only. ولأرشيف البراهين المنفصل ومواد الأطراف الأخرى شروط خاصة بها.",
+    "Develop candidate proofs and check them independently with Lean 4": "إعداد براهين مرشحة والتحقق منها بصورة مستقلة باستخدام Lean 4",
+    "Lean source;JSON": "شفرة Lean المصدرية;JSON",
+    "No account or model key for the local starter replay. Live model runs require configured credentials.": "لا يتطلب تشغيل المثال المحلي حسابًا أو مفتاحًا للنموذج. يتطلب تشغيل النماذج إعداد بيانات الاعتماد.",
+    "RES-034 · Informatics": "RES-034 · المعلوماتية",
+    "Replay a check of a candidate proof in Lean": "إعادة تنفيذ التحقق من برهان مرشح في Lean",
+    "Research resource starter catalog: Browse the resource catalog or download the comma-separated values (CSV) table . It lists 34 starting points for literature discovery, existing-data research, analysis, simulation, rese": "فهرس تمهيدي لموارد البحث. تصفح الفهرس أو نزّل جدول CSV. يضم 34 موردًا للمراجع والبيانات المتاحة والتحليل والمحاكاة وممارسات البحث.",
+    "The starter replay uses scripted candidates and runs the Lean checks locally. Record the source commit and Lean version. This example shows the verification steps.": "يستخدم المثال التمهيدي براهين مرشحة معدة مسبقًا ويشغّل فحوص Lean محليًا. سجّل معرّف تعديل المصدر وإصدار Lean. يوضح المثال خطوات التحقق.",
+    "RES-034 TheoremOS Informatics scientific_software Develop candidate proofs and check them independently with Lean 4 https://github.com/HuggingMath/theorem-os https://github.com/HuggingMath/theorem-os/blob/80ef5c6bc50e564c7f8fe1ffae67c2d256dd6ed1/README_EN.md#quick-start open_source_software No account or model key for the local starter replay. Live model runs require configured credentials. AGPL-3.0-only for project code. The separate proof archive and third-party materials have their own terms. https://github.com/HuggingMath/theorem-os/blob/80ef5c6bc50e564c7f8fe1ffae67c2d256dd6ed1/LICENSE Lean source;JSON 2026-12-01 docs_reviewed The starter replay uses scripted candidates and runs the Lean checks locally. Record the source commit and Lean version. This example shows the verification steps.": "RES-034 · المعلوماتية TheoremOS إعداد براهين مرشحة والتحقق منها بصورة مستقلة باستخدام Lean 4 https://github.com/HuggingMath/theorem-os لا يتطلب تشغيل المثال المحلي حسابًا أو مفتاحًا للنموذج. يتطلب تشغيل النماذج إعداد بيانات الاعتماد. يخضع كود المشروع لترخيص AGPL-3.0-only. ولأرشيف البراهين المنفصل ومواد الأطراف الأخرى شروط خاصة بها. شفرة Lean المصدرية;JSON 2026-12-01 يستخدم المثال التمهيدي براهين مرشحة معدة مسبقًا ويشغّل فحوص Lean محليًا. سجّل معرّف تعديل المصدر وإصدار Lean. يوضح المثال خطوات التحقق.",
+    "RES-034 TheoremOS Informatics scientific_software Develop candidate proofs and check them independently with Lean 4 https://github.com/HuggingMath/theorem-os https://github.com/HuggingMath/theorem-os/…": "RES-034 · المعلوماتية TheoremOS إعداد براهين مرشحة والتحقق منها بصورة مستقلة باستخدام Lean 4 https://github.com/HuggingMath/theorem-os…"
   },
   "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex; OSRI-0002 directory update drafted by Codex",
-  "source_digest": "94ff0be0b69a28bae2ec220c633034844720427666cbb7dc4f0328dd97e09d65",
+  "source_digest": "1da01dcd9769bec6e3a87778f9fe8e0246d7f80128b839ba177f9001934c4383",
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
-  "source_commit": "b1fe9f837eee5b9e56e54330d139dd5c09824a39"
+  "source_commit": "7750455c38080328df54eddc9460ddf9d75919b1"
 }

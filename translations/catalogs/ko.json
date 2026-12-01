@@ -5,7 +5,7 @@
   "reviewer": "unassigned",
   "review_date": "",
   "translation_date": "2026-11-17",
-  "source_digest": "94ff0be0b69a28bae2ec220c633034844720427666cbb7dc4f0328dd97e09d65",
+  "source_digest": "1da01dcd9769bec6e3a87778f9fe8e0246d7f80128b839ba177f9001934c4383",
   "messages": {
     "(10.1007/3-540-34596-5_15). Publication type: book-chapter.": "(10.1007/3-540-34596-5_15). 출판 유형: 도서 장.",
     "(2013 publisher issue).": "(2013 출판사 문제).",
@@ -11203,8 +11203,20 @@
     "· checked 2026-11-30": "· 2026-11-30 확인",
     "Help verify Pennsylvania project payments ↗": "펜실베이니아 사업 지급 검증에 참여하기 ↗",
     "November 30 research checkpoint ↗": "11월 30일 연구 진행 상황 ↗",
-    "Pennsylvania protocol v0.5 ↗": "펜실베이니아 연구 계획 v0.5 ↗"
+    "Pennsylvania protocol v0.5 ↗": "펜실베이니아 연구 계획 v0.5 ↗",
+    ". It lists 34 starting points for literature discovery, existing-data research, analysis, simulation, research communication, and research practice. It supports the six": ". 문헌 검색, 기존 데이터 연구, 분석, 시뮬레이션, 연구 소통 및 연구 실무를 위한 34가지 출발점을 제공합니다. 이 목록은 다음 여섯 가지를 지원합니다.",
+    "263 results · all content": "결과 263개 · 전체 콘텐츠",
+    "AGPL-3.0-only for project code. The separate proof archive and third-party materials have their own terms.": "프로젝트 코드에는 AGPL-3.0-only가 적용됩니다. 별도의 증명 자료실과 타사 자료에는 각각 자체 조건이 적용됩니다.",
+    "Develop candidate proofs and check them independently with Lean 4": "증명 후보를 작성하고 Lean 4로 독립적으로 검증합니다",
+    "Lean source;JSON": "Lean 소스;JSON",
+    "No account or model key for the local starter replay. Live model runs require configured credentials.": "로컬 입문 재현에는 계정이나 모델 키가 필요하지 않습니다. 실제 모델 실행에는 자격 증명을 설정해야 합니다.",
+    "RES-034 · Informatics": "RES-034 · 정보학",
+    "Replay a check of a candidate proof in Lean": "Lean으로 증명 후보를 검증하는 과정 재현",
+    "Research resource starter catalog: Browse the resource catalog or download the comma-separated values (CSV) table . It lists 34 starting points for literature discovery, existing-data research, analysis, simulation, rese": "연구 자료 입문 목록을 살펴보거나 CSV 표를 내려받으세요. 문헌 검색, 기존 데이터 연구, 분석, 시뮬레이션 및 연구 활동을 위한 자료 34개를 제공합니다.",
+    "The starter replay uses scripted candidates and runs the Lean checks locally. Record the source commit and Lean version. This example shows the verification steps.": "입문 재현에서는 미리 작성된 증명 후보를 사용하고 로컬에서 Lean 검사를 실행합니다. 소스 커밋과 Lean 버전을 기록하세요. 이 예제는 검증 단계를 보여 줍니다.",
+    "RES-034 TheoremOS Informatics scientific_software Develop candidate proofs and check them independently with Lean 4 https://github.com/HuggingMath/theorem-os https://github.com/HuggingMath/theorem-os/blob/80ef5c6bc50e564c7f8fe1ffae67c2d256dd6ed1/README_EN.md#quick-start open_source_software No account or model key for the local starter replay. Live model runs require configured credentials. AGPL-3.0-only for project code. The separate proof archive and third-party materials have their own terms. https://github.com/HuggingMath/theorem-os/blob/80ef5c6bc50e564c7f8fe1ffae67c2d256dd6ed1/LICENSE Lean source;JSON 2026-12-01 docs_reviewed The starter replay uses scripted candidates and runs the Lean checks locally. Record the source commit and Lean version. This example shows the verification steps.": "RES-034 · 정보학 TheoremOS 증명 후보를 작성하고 Lean 4로 독립적으로 검증합니다 https://github.com/HuggingMath/theorem-os 로컬 입문 재현에는 계정이나 모델 키가 필요하지 않습니다. 실제 모델 실행에는 자격 증명을 설정해야 합니다. 프로젝트 코드에는 AGPL-3.0-only가 적용됩니다. 별도의 증명 자료실과 타사 자료에는 각각 자체 조건이 적용됩니다. Lean 소스;JSON 2026-12-01 입문 재현에서는 미리 작성된 증명 후보를 사용하고 로컬에서 Lean 검사를 실행합니다. 소스 커밋과 Lean 버전을 기록하세요. 이 예제는 검증 단계를 보여 줍니다.",
+    "RES-034 TheoremOS Informatics scientific_software Develop candidate proofs and check them independently with Lean 4 https://github.com/HuggingMath/theorem-os https://github.com/HuggingMath/theorem-os/…": "RES-034 · 정보학 TheoremOS 증명 후보를 작성하고 Lean 4로 독립적으로 검증합니다 https://github.com/HuggingMath/theorem-os…"
   },
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
-  "source_commit": "b1fe9f837eee5b9e56e54330d139dd5c09824a39"
+  "source_commit": "7750455c38080328df54eddc9460ddf9d75919b1"
 }
