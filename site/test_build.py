@@ -38,7 +38,10 @@ class Records(unittest.TestCase):
     def test_current_records(self):
         projects, summaries, targets = project_data(self.root)
         self.assertIn('OSRI-0002', {project['project_id'] for project in projects})
-        self.assertEqual(len(targets), 3)
+        pa_targets = {target['venue']: target for target in targets if target['project_id'] == 'OSRI-0002'}
+        self.assertEqual(pa_targets['The Journal of Rural Health']['status'], 'selected')
+        self.assertEqual(pa_targets['Journal of Appalachian Health']['status'], 'candidate')
+        self.assertEqual(len([target for target in targets if target['project_id'] == 'OSRI-0001']), 3)
         self.assertEqual(project_status(summaries['OSRI-0001']), 'Active · Research')
 
     def test_stage_and_activity_validation(self):

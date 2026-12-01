@@ -73,5 +73,83 @@
     ],
     "verified_on": "2026-11-15",
     "verification_notes": "The October 2026 knowledge-base update changes the disclosure location stated in the 2023 editorial. Use the newer dedicated-disclosure process and reconfirm it at submission. JMIR XR is distinct from the flagship journal."
+  },
+  {
+    "target_id": "OSRI-0002-JRH",
+    "project_id": "OSRI-0002",
+    "venue": "The Journal of Rural Health",
+    "status": "selected",
+    "selected_by": "Cole / @ajhcs",
+    "selected_on": "2026-12-01",
+    "selection_reference": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/49ef545897f5d633b59b79aa128667d72ea50074/governance/protocol-decisions.md#pennsylvania-paper-on-december-1-2026",
+    "audience": "Rural health policy researchers and public officials who explain spending decisions.",
+    "scope": "Statewide verification of payment for named rural health projects in Pennsylvania.",
+    "article_types": [
+      "Original Article"
+    ],
+    "methods": "Define rural eligibility. Report both payment endpoints, source coverage and the paired comparison across two snapshots.",
+    "overlap": "Published studies show how group-level financial reports can obscure spending on individual rural institutions or training programs.",
+    "cost": "Standard subscription route selected. The open-access fee is optional. Mandatory charges for the standard route still need confirmation.",
+    "ai_disclosure": "Disclose material AI use, its purpose and the checks completed by the human authors.",
+    "rationale": "A reader can use the findings to identify which project payments are documented and which accounting record would resolve an open question.",
+    "recommendation": "First choice for the statewide paper. June 2027 is the submission planning target.",
+    "sources": [
+      {
+        "title": "Journal author instructions",
+        "url": "https://onlinelibrary.wiley.com/page/journal/17480361/homepage/forauthors.html",
+        "checked_on": "2026-12-01"
+      },
+      {
+        "title": "Wiley open-access options",
+        "url": "https://onlinelibrary.wiley.com/page/journal/17480361/homepage/fundedaccess.html",
+        "checked_on": "2026-12-01"
+      },
+      {
+        "title": "Wiley publishing ethics and AI guidance",
+        "url": "https://authors.wiley.com/ethics-guidelines/index.html#ai",
+        "checked_on": "2026-12-01"
+      },
+      {
+        "title": "Rural training program funding study",
+        "url": "https://doi.org/10.1111/jrh.70185",
+        "checked_on": "2026-12-01"
+      }
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "target_id": "OSRI-0002-JAH",
+    "project_id": "OSRI-0002",
+    "venue": "Journal of Appalachian Health",
+    "status": "candidate",
+    "audience": "Appalachian health practitioners, community partners and policymakers.",
+    "scope": "A Pennsylvania finding with a demonstrated use for Appalachian communities.",
+    "article_types": [
+      "Research Report"
+    ],
+    "methods": "Identify the geography served before reviewing payments. Retain mixed, statewide and unknown service areas.",
+    "overlap": "The journal has published on Appalachian mini-grants and public reporting of opioid-settlement spending.",
+    "cost": "The journal publishes without charge to authors or readers.",
+    "ai_disclosure": "Describe material AI assistance and human verification. Recheck journal instructions before submission.",
+    "rationale": "An oversight group could use a documented local case to decide what it can report about a named project.",
+    "recommendation": "Conditional alternative if the study demonstrates Appalachian relevance. A payee address alone cannot establish where a project serves residents.",
+    "sources": [
+      {
+        "title": "Journal author instructions",
+        "url": "https://uknowledge.uky.edu/jah/styleguide.html",
+        "checked_on": "2026-12-01"
+      },
+      {
+        "title": "Journal fee and publication policies",
+        "url": "https://uknowledge.uky.edu/jah/policies.html",
+        "checked_on": "2026-12-01"
+      },
+      {
+        "title": "Appalachian spending editorial",
+        "url": "https://doi.org/10.13023/jah.0703.01",
+        "checked_on": "2026-12-01"
+      }
+    ],
+    "verified_on": "2026-12-01"
   }
 ]
