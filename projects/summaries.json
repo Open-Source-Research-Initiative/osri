@@ -75,15 +75,15 @@
   },
   {
     "project_id": "OSRI-0002",
-    "short_title": "Public health data acquisition",
-    "question": "At each of two prespecified reporting dates, for how many of Pennsylvania’s 179 announced Rural Health Transformation projects can public records verify that the Commonwealth or an authorized intermediary paid at least some money for the named work by the financial cutoff? Which conclusions can a reader reach from the program’s own financial reports, and which change after checking other public payment or receipt records covering the same period?",
-    "summary": "The first paper examines what Pennsylvania’s public records establish about payment for announced rural health projects.",
-    "status_detail": "Draft v0.6 is under review. The 179-project audit and the 48-project held-out comparison are closed.",
-    "methods": "The acquisition phase produced bounded findings. The Pennsylvania study distinguishes project payment or receipt from a dated state-issued transaction and compares sources covering the same period.",
+    "short_title": "Pennsylvania rural health project payments",
+    "question": "For how many Rural Health Transformation projects announced in Pennsylvania in the five years ending December 2, 2026 can public records verify that the Commonwealth or an authorized intermediary paid at least some money for the named work?",
+    "summary": "The study traces announced projects to records of money paid for specific work in rural Pennsylvania.",
+    "status_detail": "Collection is under way. The state register lists 179 projects. The team is checking other official announcements and gathering payment records.",
+    "methods": "At two reporting dates, compare the program’s financial reports with public payment and receipt records for the same period. Trace each payment to the named work and report paid dollars with unresolved project allocations where a comparable cash total is available.",
     "materials": [
       {
-        "title": "Pennsylvania draft protocol v0.6",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/main/research/pa-rht/protocol-v0.6.md"
+        "title": "Study plan and data collection",
+        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/pull/25"
       },
       {
         "title": "Pennsylvania annual report and payment definitions",
@@ -92,53 +92,40 @@
       {
         "title": "First-paper publication plan",
         "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/main/writing/README.md"
-      },
-      {
-        "title": "November 30 research checkpoint",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/main/research/checkpoints/2026-11-30/README.md"
-      },
-      {
-        "title": "Eight-case pilot findings",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/54c3ee6d0f50eb06e0bda1782d57e68555f44d07/research/pilot-findings/README.md"
       }
     ],
     "contribution": {
       "title": "Help verify Pennsylvania project payments",
-      "summary": "Review the financial evidence, the Cameron payment link, or the manual comparison.",
-      "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/main/research/pa-rht/README.md#where-help-would-move-the-study-forward"
+      "summary": "Identify an official project announcement or a public financial record that connects a payment to specific work.",
+      "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues"
     },
     "outputs": [
-      "Pennsylvania payment study in protocol development. Submission target June 2027."
+      "Project and payment tables for local MATLAB analysis are in preparation."
     ],
-    "verified_on": "2026-12-01",
+    "verified_on": "2026-12-02",
     "sources": [
       {
-        "title": "Pennsylvania draft protocol v0.6",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/49ef545897f5d633b59b79aa128667d72ea50074/research/pa-rht/protocol-v0.6.md",
-        "checked_on": "2026-12-01"
+        "title": "Study plan and data collection",
+        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/pull/25",
+        "checked_on": "2026-12-02"
       },
       {
-        "title": "Pennsylvania annual report and payment definitions",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/49ef545897f5d633b59b79aa128667d72ea50074/research/pa-rht/reporting-evidence.md",
-        "checked_on": "2026-12-01"
+        "title": "Pennsylvania DHS project register",
+        "url": "https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-eligible-projects",
+        "checked_on": "2026-12-02"
       },
       {
-        "title": "November 30 research checkpoint",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/main/research/checkpoints/2026-11-30/README.md",
-        "checked_on": "2026-11-30"
-      },
-      {
-        "title": "Contributor screening",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/54c3ee6d0f50eb06e0bda1782d57e68555f44d07/research/screening/README.md",
-        "checked_on": "2026-11-17"
+        "title": "Project and payment table preparation",
+        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/24",
+        "checked_on": "2026-12-02"
       }
     ],
     "stage": "research",
     "activity": "active",
     "status_decision": {
       "by": "Cole / @ajhcs",
-      "on": "2026-12-01",
-      "note": "The lead selected the two-snapshot question and The Journal of Rural Health for the first paper."
+      "on": "2026-12-02",
+      "note": "The lead approved the five-year announcement window and the start of data collection."
     }
   },
   {
