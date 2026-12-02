@@ -1001,7 +1001,6 @@
     "Access: page for the full official author guidelines. The stated average 30-day decision has no measurement period, sample size or desk-rejection definition; it was not promoted into a dated performance metric. Access: blocked for attempted Sage metrics endpoints, including https://journals.sagepub.com/overview-metric/SJP (urllib HTTP 403).": "액세스: 전체 공식 저자 지침 페이지. 명시된 평균 30일 결정에는 측정 기간, 표본 크기 또는 데스크 거부 정의가 없습니다. 날짜가 지정된 성능 지표로 승격되지 않았습니다. 액세스: https://journals.sagepub.com/overview-metric/SJP(urllib HTTP 403)를 포함하여 시도된 Sage 메트릭 엔드포인트에 대해 차단되었습니다.",
     "Accessible source excerpts are weaker than reading the full page. Board, applicable policies, independent index records and article samples require further verification. Supplemental pass: outstanding core policy, ownership or review details remain unresolved where marked unclear; article metadata does not establish review conduct. Index findings include later independent registry checks; earlier access failures describe the original attempts. Scopus coverage is the October 2026 workbook snapshot. Documented policy is not proof of its execution for every manuscript.": "접근 가능한 소스 발췌문은 전체 페이지를 읽는 것보다 약합니다. 이사회, 해당 정책, 독립적인 색인 기록 및 기사 샘플에는 추가 검증이 필요합니다. 보충 통과: 미해결 핵심 정책, 소유권 또는 검토 세부 사항이 불분명하다고 표시된 부분은 해결되지 않은 상태로 남아 있습니다. 기사 메타데이터는 리뷰 수행을 설정하지 않습니다. 색인 결과에는 이후의 독립적인 레지스트리 확인이 포함됩니다. 이전 액세스 실패는 원래 시도를 나타냅니다. Scopus 적용 범위는 2026년 10월 통합 문서 스냅샷입니다. 문서화된 정책은 모든 원고에 대한 실행을 증명하지 않습니다.",
     "Account or key": "계정 또는 키",
-    "Acquiring Public Data for U.S. Health-Systems Research · OSRI": "미국 보건의료 시스템 연구를 위한 공개 데이터 수집 · OSRI",
     "Acrobot state and control trajectory; upstream executable publishes LCM visualization. Add an explicitly documented state/torque logger for quantitative comparison.": "Acrobot 상태 및 제어 궤적; 업스트림 실행 파일은 LCM 시각화를 게시합니다. 정량적 비교를 위해 명시적으로 문서화된 상태/토크 로거를 추가합니다.",
     "Acrobot swing-up model and controller; Drake spong_controller.h explicitly cites this 1994 paper.": "Acrobot 스윙업 모델 및 컨트롤러; Drake spong_controller.h는 이 1994년 논문을 명시적으로 인용합니다.",
     "Action and record": "행동과 기록",
@@ -11247,12 +11246,13 @@
     "Pennsylvania rural health project payments": "펜실베이니아주 농촌 보건의료 사업 지급 내역",
     "Project and payment table preparation": "사업 및 지급 내역 표 준비",
     "Project and payment tables for local MATLAB analysis are in preparation.": "로컬 MATLAB 분석에 사용할 사업 및 지급 내역 표를 준비하고 있습니다.",
-    "Research / OSRI-0002 OSRI-0002 · Healthcare / Informatics / Engineering Acquiring Public Data for U.S. Health-Systems Research The study traces announced projects to records of money paid for specific…": "연구 / OSRI-0002 OSRI-0002 · 보건의료 / 정보학 / 공학 미국 보건의료체계 연구를 위한 공공 데이터 수집 발표된 사업의 지급 기록을 추적합니다…",
     "Research checkpoint · source checked 2026-12-02": "연구 진행 상황 · 2026년 12월 2일 출처 확인",
     "Study plan and data collection": "연구 계획 및 자료 수집",
     "Study plan and data collection ↗": "연구 계획 및 자료 수집 ↗",
     "The study traces announced projects to records of money paid for specific work in rural Pennsylvania.": "펜실베이니아주 농촌에서 발표된 사업을 대상으로, 어떤 작업에 자금이 지급됐는지 기록을 추적합니다.",
-    "· checked 2026-12-02": "· 2026년 12월 2일 확인"
+    "· checked 2026-12-02": "· 2026년 12월 2일 확인",
+    "Research / OSRI-0002 OSRI-0002 · Healthcare / Informatics / Engineering Verifying payments for Pennsylvania’s rural health projects The study traces announced projects to records of money paid for spe…": "연구 / OSRI-0002 OSRI-0002 · 보건의료 / 정보학 / 공학 펜실베이니아주 농촌 보건의료 사업 지급 내역 확인 발표된 사업의 지급 기록을 추적합니다…",
+    "Verifying payments for Pennsylvania’s rural health projects · OSRI": "펜실베이니아주 농촌 보건의료 사업 지급 내역 확인 · OSRI"
   },
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
   "source_commit": "7750455c38080328df54eddc9460ddf9d75919b1"

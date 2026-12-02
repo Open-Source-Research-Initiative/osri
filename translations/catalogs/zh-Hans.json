@@ -1001,7 +1001,6 @@
     "Access: page for the full official author guidelines. The stated average 30-day decision has no measurement period, sample size or desk-rejection definition; it was not promoted into a dated performance metric. Access: blocked for attempted Sage metrics endpoints, including https://journals.sagepub.com/overview-metric/SJP (urllib HTTP 403).": "访问：完整的官方作者指南页面。所规定的平均 30 天决策没有测量期、样本量或案头拒绝定义；它没有被提升为过时的绩效指标。访问：阻止尝试 Sage 指标端点，包括 https://journals.sagepub.com/overview-metric/SJP (urllib HTTP 403)。",
     "Accessible source excerpts are weaker than reading the full page. Board, applicable policies, independent index records and article samples require further verification. Supplemental pass: outstanding core policy, ownership or review details remain unresolved where marked unclear; article metadata does not establish review conduct. Index findings include later independent registry checks; earlier access failures describe the original attempts. Scopus coverage is the October 2026 workbook snapshot. Documented policy is not proof of its execution for every manuscript.": "可访问的源代码摘录比阅读整页要弱。董事会、适用政策、独立索引记录和文章样本需要进一步验证。补充通过：未解决的核心政策、所有权或审查细节仍未解决，且标记不明确；文章元数据不建立审查行为。索引结果包括后来的独立注册检查；早期的访问失败描述了最初的尝试。 Scopus 覆盖范围是 2026 年 10 月工作簿快照。书面政策并不能证明其对每份稿件的执行情况。",
     "Account or key": "帐户或密钥",
-    "Acquiring Public Data for U.S. Health-Systems Research · OSRI": "获取美国卫生系统研究所需的公共数据 · OSRI",
     "Acrobot state and control trajectory; upstream executable publishes LCM visualization. Add an explicitly documented state/torque logger for quantitative comparison.": "Acrobot状态和控制轨迹；上游可执行文件发布 LCM 可视化。添加明确记录的状态/扭矩记录器以进行定量比较。",
     "Acrobot swing-up model and controller; Drake spong_controller.h explicitly cites this 1994 paper.": "Acrobot摆动模型及控制器； Drake spong_controller.h 明确引用了这篇 1994 年的论文。",
     "Action and record": "行动与记录",
@@ -11247,12 +11246,13 @@
     "Pennsylvania rural health project payments": "宾夕法尼亚州农村医疗项目付款",
     "Project and payment table preparation": "项目表与付款表的整理",
     "Project and payment tables for local MATLAB analysis are in preparation.": "团队正在整理项目表和付款表，以便在本地使用 MATLAB 分析。",
-    "Research / OSRI-0002 OSRI-0002 · Healthcare / Informatics / Engineering Acquiring Public Data for U.S. Health-Systems Research The study traces announced projects to records of money paid for specific…": "研究 / OSRI-0002 OSRI-0002 · 医疗健康 / 信息学 / 工程 获取用于美国医疗系统研究的公共数据 本研究追溯已公布项目的付款记录……",
     "Research checkpoint · source checked 2026-12-02": "研究进展 · 来源核查日期为 2026 年 12 月 2 日",
     "Study plan and data collection": "研究计划与数据收集",
     "Study plan and data collection ↗": "研究计划与数据收集 ↗",
     "The study traces announced projects to records of money paid for specific work in rural Pennsylvania.": "本研究追溯宾夕法尼亚州农村地区已公布的项目，查找为具体工作付款的记录。",
-    "· checked 2026-12-02": "· 核查日期为 2026 年 12 月 2 日"
+    "· checked 2026-12-02": "· 核查日期为 2026 年 12 月 2 日",
+    "Research / OSRI-0002 OSRI-0002 · Healthcare / Informatics / Engineering Verifying payments for Pennsylvania’s rural health projects The study traces announced projects to records of money paid for spe…": "研究 / OSRI-0002 OSRI-0002 · 医疗健康 / 信息学 / 工程 核实宾夕法尼亚州农村医疗项目的付款情况 本研究追溯已公布项目的付款记录……",
+    "Verifying payments for Pennsylvania’s rural health projects · OSRI": "核实宾夕法尼亚州农村医疗项目的付款情况 · OSRI"
   },
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
   "source_commit": "7750455c38080328df54eddc9460ddf9d75919b1"

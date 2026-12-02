@@ -999,7 +999,6 @@
     "Access: page for the full official author guidelines. The stated average 30-day decision has no measurement period, sample size or desk-rejection definition; it was not promoted into a dated performance metric. Access: blocked for attempted Sage metrics endpoints, including https://journals.sagepub.com/overview-metric/SJP (urllib HTTP 403).": "الوصول: صفحة للحصول على المبادئ التوجيهية الرسمية الكاملة للمؤلف. ولا يوجد في القرار المذكور متوسط 30 يوما فترة قياس أو حجم عينة أو تعريف لرفض المكتب؛ لم تتم ترقيته إلى مقياس أداء مؤرخ. الوصول: تم حظر نقاط نهاية مقاييس Sage ، بما في ذلك https://journals.sagepub.com/overview-metric/SJP (URLLIB HTTP 403).",
     "Accessible source excerpts are weaker than reading the full page. Board, applicable policies, independent index records and article samples require further verification. Supplemental pass: outstanding core policy, ownership or review details remain unresolved where marked unclear; article metadata does not establish review conduct. Index findings include later independent registry checks; earlier access failures describe the original attempts. Scopus coverage is the October 2026 workbook snapshot. Documented policy is not proof of its execution for every manuscript.": "مقتطفات المصدر التي يمكن الوصول إليها أضعف من قراءة الصفحة الكاملة. يتطلب مجلس الإدارة والسياسات المعمول بها وسجلات الفهرس المستقلة وعينات المقالات مزيدًا من التحقق. تمريرة تكميلية: تظل تفاصيل السياسة أو الملكية أو المراجعة الأساسية المعلقة دون حل في حالة عدم وضوحها ؛ مقالة البيانات الوصفية لا تنشئ سلوك مراجعة. وتشمل نتائج الفهرس عمليات فحص مستقلة لاحقة للسجلات؛ حالات فشل الوصول السابقة تصف المحاولات الأصلية. Scopus التغطية هي لقطة أكتوبر 2026 المصنف. السياسة الموثقة ليست دليلا على تنفيذها لكل مخطوطة.",
     "Account or key": "الحساب أو المفتاح",
-    "Acquiring Public Data for U.S. Health-Systems Research · OSRI": "الحصول على البيانات العامة لأبحاث النظم الصحية في الولايات المتحدة · OSRI",
     "Acrobot state and control trajectory; upstream executable publishes LCM visualization. Add an explicitly documented state/torque logger for quantitative comparison.": "حالة Acrobot ومسار التحكم ؛ تنشر القابل للتنفيذ المنبع التصور LCM. إضافة مسجل حالة / عزم الدوران موثقة صراحة للمقارنة الكمية.",
     "Acrobot swing-up model and controller; Drake spong_controller.h explicitly cites this 1994 paper.": "أكروبوت سوينغ متابعة نموذج وحدة تحكم؛ Drake Spong_controller.h يستشهد صراحة هذه الورقة 1994.",
     "Action and record": "الإجراء والسجل",
@@ -11245,12 +11244,13 @@
     "Pennsylvania rural health project payments": "مدفوعات مشاريع الصحة الريفية في بنسلفانيا",
     "Project and payment table preparation": "إعداد جداول المشاريع والمدفوعات",
     "Project and payment tables for local MATLAB analysis are in preparation.": "يجري إعداد جداول المشاريع والمدفوعات لتحليلها محليًا باستخدام MATLAB.",
-    "Research / OSRI-0002 OSRI-0002 · Healthcare / Informatics / Engineering Acquiring Public Data for U.S. Health-Systems Research The study traces announced projects to records of money paid for specific…": "الأبحاث / OSRI-0002 OSRI-0002 · الرعاية الصحية / المعلوماتية / الهندسة الحصول على بيانات عامة لبحوث النظم الصحية الأمريكية تتتبع الدراسة سجلات المدفوعات للمشاريع المعلنة…",
     "Research checkpoint · source checked 2026-12-02": "تقدم البحث · جرى التحقق من المصدر في 2 ديسمبر 2026",
     "Study plan and data collection": "خطة الدراسة وجمع البيانات",
     "Study plan and data collection ↗": "خطة الدراسة وجمع البيانات ↗",
     "The study traces announced projects to records of money paid for specific work in rural Pennsylvania.": "تتتبع الدراسة سجلات المشاريع المعلنة لمعرفة ما دُفع مقابل أعمال محددة في المناطق الريفية في بنسلفانيا.",
-    "· checked 2026-12-02": "· جرى التحقق في 2 ديسمبر 2026"
+    "· checked 2026-12-02": "· جرى التحقق في 2 ديسمبر 2026",
+    "Research / OSRI-0002 OSRI-0002 · Healthcare / Informatics / Engineering Verifying payments for Pennsylvania’s rural health projects The study traces announced projects to records of money paid for spe…": "الأبحاث / OSRI-0002 OSRI-0002 · الرعاية الصحية / المعلوماتية / الهندسة التحقق من مدفوعات مشاريع الصحة الريفية في بنسلفانيا تتتبع الدراسة سجلات المدفوعات للمشاريع المعلنة…",
+    "Verifying payments for Pennsylvania’s rural health projects · OSRI": "التحقق من مدفوعات مشاريع الصحة الريفية في بنسلفانيا · OSRI"
   },
   "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex; OSRI-0002 directory update drafted by Codex",
   "source_digest": "1c25a40ab0b0b44221ddc9ed8de2c6adb76b1ff10e35aae5423eccd92e0613a0",
