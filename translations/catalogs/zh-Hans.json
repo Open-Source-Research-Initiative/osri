@@ -5,7 +5,7 @@
   "reviewer": "unassigned",
   "review_date": "",
   "translation_date": "2026-11-17",
-  "source_digest": "1c25a40ab0b0b44221ddc9ed8de2c6adb76b1ff10e35aae5423eccd92e0613a0",
+  "source_digest": "af7a696b8e472668ff8e9ee0d7605448da14f74941b6b15e27b1553d6e2ac823",
   "messages": {
     "(10.1007/3-540-34596-5_15). Publication type: book-chapter.": "（10.1007/3-540-34596-5_15). 出版物类型：书籍章节。",
     "(2013 publisher issue).": "（2013 年出版商问题）。",
@@ -11256,7 +11256,19 @@
     "for an Original Article through its standard subscription route, with June 2027 as the submission planning target. The census and held-out study are closed for protocol review.": "，拟通过标准订阅方式发表原创研究论文，计划于2027年6月投稿。项目总体审查和预留样本比较均未启动，方案正在评审。",
     "is a conditional alternative if the findings establish a specific use for Appalachian communities.": "是备选期刊，前提是研究结果能为阿巴拉契亚社区提供明确的实际用途。",
     "on December 1, 2026 for a Pennsylvania Original Article through the standard subscription route. June 2027 is a submission planning target.": "，于2026年12月1日将该刊确定为宾夕法尼亚州研究原创论文的投稿目标，采用标准订阅方式。计划于2027年6月投稿。",
-    "· checked 2026-12-01": "· 核查于 2026-12-01"
+    "· checked 2026-12-01": "· 核查于 2026-12-01",
+    ". It lists 34 starting points for literature discovery, existing-data research, analysis, simulation, research communication, and research practice. It supports the six": "。目录列出 34 项资源，涵盖文献检索、现有数据研究、分析、模拟、研究交流和研究实践。它支持六个",
+    "AGPL-3.0-only for project code. The separate proof archive and third-party materials have their own terms.": "项目代码采用 AGPL-3.0-only。独立证明档案和第三方材料分别适用各自的条款。",
+    "Develop candidate proofs and check them independently with Lean 4": "编写候选证明，并用 Lean 4 独立检查",
+    "Lean source;JSON": "Lean 源码;JSON",
+    "No account or model key for the local starter replay. Live model runs require configured credentials.": "本地入门回放无需账号或模型密钥。实际运行模型需要配置凭据。",
+    "RES-034 · Informatics": "RES-034 · 信息学",
+    "Replay a check of a candidate proof in Lean": "回放 Lean 对候选证明的检查",
+    "Research resource starter catalog: Browse the resource catalog or download the comma-separated values (CSV) table . It lists 34 starting points for literature discovery, existing-data research, analysis, simulation, rese": "研究资源入门目录：浏览目录或下载 CSV 表。目录涵盖文献检索、现有数据研究、分析、模拟、研究交流和研究实践，共有 34 项资源。",
+    "The starter replay uses scripted candidates and runs the Lean checks locally. Record the source commit and Lean version. This example shows the verification steps.": "入门回放使用预设的候选证明，并在本地运行 Lean 检查。请记录源码提交和 Lean 版本。该示例展示检查步骤。",
+    "263 results · all content": "263 条结果 · 全部内容",
+    "RES-034 TheoremOS Informatics scientific_software Develop candidate proofs and check them independently with Lean 4 https://github.com/HuggingMath/theorem-os-harness https://github.com/HuggingMath/theorem-os-harness/blob/ff0dc39797ba4b708864147147e30dc97e55a99e/README.md#5-command-local-lean-replay-zero-api-keys open_source_software No account or model key for the local starter replay. Live model runs require configured credentials. AGPL-3.0-only for project code. The separate proof archive and third-party materials have their own terms. https://github.com/HuggingMath/theorem-os-harness/blob/ff0dc39797ba4b708864147147e30dc97e55a99e/LICENSE Lean source;JSON 2026-12-19 docs_reviewed The starter replay uses scripted candidates and runs the Lean checks locally. Record the source commit and Lean version. This example shows the verification steps.": "RES-034 · 信息学 TheoremOS 编写候选证明，并用 Lean 4 独立检查 https://github.com/HuggingMath/theorem-os-harness 本地入门回放无需账号或模型密钥。实际运行模型需要配置凭据。 项目代码采用 AGPL-3.0-only。独立证明档案和第三方材料分别适用各自的条款。 Lean 源码;JSON 2026-12-19 入门回放使用预设的候选证明，并在本地运行 Lean 检查。请记录源码提交和 Lean 版本。该示例展示检查步骤。",
+    "RES-034 TheoremOS Informatics scientific_software Develop candidate proofs and check them independently with Lean 4 https://github.com/HuggingMath/theorem-os-harness https://github.com/HuggingMath/the…": "RES-034 · 信息学 TheoremOS 编写候选证明，并用 Lean 4 独立检查 https://github.com/HuggingMath/theorem-os-harness https://github.com/HuggingMath/the…"
   },
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
   "source_commit": "7750455c38080328df54eddc9460ddf9d75919b1"
